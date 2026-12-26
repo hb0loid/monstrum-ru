@@ -4,7 +4,12 @@
 текст, субтитры и текстуры с надписями, озвучены аудиодневники, голос подводной лодки и концовки с ней.
 
 ![Главное меню](docs/menu.jpg)
-Трейлер https://youtu.be/dh4CElf2ZIo
+
+## Трейлер
+
+[![Смотреть трейлер на YouTube](https://img.youtube.com/vi/dh4CElf2ZIo/maxresdefault.jpg)](https://youtu.be/dh4CElf2ZIo)
+
+[▶ Смотреть на YouTube](https://youtu.be/dh4CElf2ZIo)
 
 ## Установка
 
