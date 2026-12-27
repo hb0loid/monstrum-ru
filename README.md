@@ -1,15 +1,14 @@
 # Русификатор Monstrum
 
-Любительский перевод игры **Monstrum** на русский язык. Переведены
-текст, субтитры и текстуры с надписями, озвучены аудиодневники, голос подводной лодки и концовки с ней.
+Любительский перевод игры **Monstrum** на русский язык. Переведено всё: текст, аудио, видео.
 
-![Главное меню](docs/menu.jpg)
-
-## Трейлер
+## Крутой трейлер от iDomovoi
 
 [![Смотреть трейлер на YouTube](https://img.youtube.com/vi/dh4CElf2ZIo/maxresdefault.jpg)](https://youtu.be/dh4CElf2ZIo)
 
-[▶ Смотреть на YouTube](https://youtu.be/dh4CElf2ZIo)
+## Не менее крутой трейлер от меня
+
+[![Смотреть трейлер на YouTube](https://img.youtube.com/vi/dh4CElf2ZIo/maxresdefault.jpg)](https://youtu.be/watch?v=kPaW-k-z9J4)
 
 ## Установка
 
