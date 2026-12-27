@@ -26,8 +26,8 @@
 
 **The Loop Team**
 
-- iDomovoi (aka asmodeus.exe) — руководитель проекта, редактор локализации, режиссёр дубляжа
-- макщ (aka HyperBoloid) — главный программист, текстуры, саунд-дизайн
+- iDomovoi (aka asmodeus.exe) - руководитель проекта, редактор локализации, режиссёр дубляжа
+- макщ (aka HyperBoloid) - главный программист, текстуры, саунд-дизайн
 - Роли дублировали: kitfin, cocok007, Daliel Fargus, bisikovna, Швед
 
 При разработке использовался ИИ Claude (Anthropic).
