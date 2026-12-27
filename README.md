@@ -6,7 +6,7 @@
 
 [![Смотреть трейлер на YouTube](https://img.youtube.com/vi/dh4CElf2ZIo/maxresdefault.jpg)](https://youtu.be/dh4CElf2ZIo)
 
-## Не менее крутой трейлер от меня
+## Смешной* трейлер от меня
 
 [![Смотреть трейлер на YouTube](https://img.youtube.com/vi/dh4CElf2ZIo/maxresdefault.jpg)](https://youtu.be/watch?v=kPaW-k-z9J4)
 
